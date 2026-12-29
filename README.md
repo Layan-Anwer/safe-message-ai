@@ -1,4 +1,4 @@
-# layan/SafeMessage AI
+# SafeMessage AI
 
 Educational prototype for English SMS spam classification. Starter scaffold created with AI assistance; not a deployed or completed student project until the steps below are actually performed.
 
