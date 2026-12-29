@@ -1,0 +1,40 @@
+{
+  "train_size": 4127,
+  "test_size": 1032,
+  "seed": 42,
+  "model": {
+    "accuracy": 0.9408914728682171,
+    "precision_spam": 1.0,
+    "recall_spam": 0.5234375,
+    "f1_spam": 0.6871794871794872,
+    "confusion_matrix_ham_spam": [
+      [
+        904,
+        0
+      ],
+      [
+        61,
+        67
+      ]
+    ]
+  },
+  "baseline_most_frequent": {
+    "accuracy": 0.875968992248062,
+    "precision_spam": 0.0,
+    "recall_spam": 0.0,
+    "f1_spam": 0.0,
+    "confusion_matrix_ham_spam": [
+      [
+        904,
+        0
+      ],
+      [
+        128,
+        0
+      ]
+    ]
+  },
+  "valid_messages_before_deduplication": 5574,
+  "unique_non_conflicting_messages": 5159,
+  "dataset": "UCI SMS Spam Collection (2011), CC BY 4.0"
+}
