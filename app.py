@@ -21,7 +21,7 @@ except Exception:
     st.stop()
 
 example = st.selectbox("Choose a fictional example", ["Write my own sample",
-    "Let's meet at the library at 4 pm.",
+    "Let's meet at the library at 4 pm.","URGENT! You won a free gift card. Claim it now!","lend me some money",
     "Congratulations! You won a free prize. Claim now!"])
 message = st.text_area("English message", value="" if example == "Write my own sample" else example,
                        max_chars=500, key="message_" + example)
